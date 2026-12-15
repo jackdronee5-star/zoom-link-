@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Place an Order | Zoom Link</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">ZOOM LINK</a>
+      <p>Fresh and steady supply</p>
+    </header>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="products.html">Products</a
+      ><a href="order.html">Place an Order</a
+      ><a href="index.html#contact">Contact</a>
+    </nav>
+    <main class="order-container">
+      <p class="eyebrow">ZOOM LINK SHOP</p>
+      <h1>Place your order</h1>
+      <p class="intro">
+        Fill in the details below. Your order will open in WhatsApp for you to
+        review and send.
+      </p>
+      <form id="orderForm">
+        <label for="customerName">Full name</label>
+        <input
+          type="text"
+          id="customerName"
+          name="customerName"
+          placeholder="Enter your full name"
+          autocomplete="name"
+          required
+        />
+        <label for="phone">Your phone number</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="e.g. 07XXXXXXXX"
+          autocomplete="tel"
+          required
+        />
+        <label for="product">Select product</label>
+        <select id="product" name="product" required>
+          <option value="">Choose a product</option>
+          <option>Smartphone</option>
+          <option>Laptop</option>
+          <option>Headphones</option>
+          <option>Smart Watch</option>
+          <option>Phone Charger</option>
+          <option>Other Accessories</option>
+        </select>
+        <label for="quantity">Quantity</label>
+        <input
+          type="number"
+          id="quantity"
+          name="quantity"
+          min="1"
+          step="1"
+          value="1"
+          required
+        />
+        <label for="location">Delivery / collection location</label>
+        <input
+          type="text"
+          id="location"
+          name="location"
+          placeholder="Where should we deliver or meet you?"
+          required
+        />
+        <label for="message">Additional information (optional)</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          placeholder="Brand, model, colour or other requests"
+        ></textarea>
+        <button class="button submit-button" type="submit">
+          Continue to WhatsApp
+        </button>
+        
+        <p
+          id="formStatus"
+          class="form-status"
+          role="status"
+          aria-live="polite"
+        ></p>
+      </form>
+    </main>
+    <footer class="site-footer">
+      <strong>ZOOM LINK</strong>
+      <p>Fresh and steady supply</p>
+      <p>WhatsApp: 0769845309 · jackdronee5@gmail.com</p>
+    </footer>
+    <script src="order.js"></script>
+  </body>
+</html>
